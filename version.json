@@ -1,0 +1,11 @@
+{
+  "name": "経理 Android",
+  "displayName": "経理 Android by Urushihara v1.0.0",
+  "package": "jp.urushihara.keiri",
+  "versionName": "1.0.0",
+  "versionCode": 10000,
+  "minSdk": 29,
+  "apk": "Keiri-Android-v1.0.0.apk",
+  "sha256": "835929032633f40e2211a3bf9d31a331315b9cad544b3e0d191624672e7bce9d",
+  "date": "2026-12-28"
+}
